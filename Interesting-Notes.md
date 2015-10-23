@@ -1,0 +1,3 @@
+- Seem to be missing pages at the beginning.
+- Neumes seem to include letters occasionally. 
+- 
