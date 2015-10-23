@@ -1,3 +1,6 @@
 - Seem to be missing pages at the beginning.   
 - Neumes seem to include letters occasionally. 
-- 
+- Abbreviations have lines over them and include: 
+    - sci for sancti
+    - nat for nato
+    - s for sancti
