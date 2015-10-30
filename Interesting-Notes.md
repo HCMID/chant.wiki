@@ -6,3 +6,4 @@
     - s for sancti
     - p for post
     -
+-Page 87: "Introibo ad altare" appears at the end of a section as opposed to the beginning, which is what the text suggests.
