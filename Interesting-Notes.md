@@ -7,3 +7,6 @@
     - p for post
     -
 -Page 87: "Introibo ad altare" appears at the end of a section as opposed to the beginning, which is what the text suggests.
+-111 weird figure-8/p-shaped symbol. 
+-126 "ET PLAC"; 153 "ET IMMIS"; 156 "BENEDICTUS"
+-135 Speaker change to "IR" in black - not orange - ink
