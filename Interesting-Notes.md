@@ -12,4 +12,5 @@
 -135 Speaker change to "IR" in black - not orange - ink
 
 -Page 259 Includes Feria IIII and Feria VI. Feria V is absent. 
+-Page 384 features Greek in alternating orange, blue, and green ink.
 -Page 385, Sanctus Deus etc., is written in alternating blue and green ink.
