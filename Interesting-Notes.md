@@ -15,5 +15,6 @@
 -Page 384 features Greek in alternating orange, blue, and green ink.
 -Page 385, Sanctus Deus etc., is written in alternating blue and green ink.
 -Page 190, Et ab homino(?) appears in different handwriting, possible erasure at start of line.
+-Page 546, features Greek in orange, below a line of latin in orange.
 
 After 10 pages of possible call-and-response, 428 is all in orange ink. Moreover, from here on out the neumes are either not present or in the margin (with exceptions: 434-435)
