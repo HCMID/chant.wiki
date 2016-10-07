@@ -1,0 +1,1 @@
+Page 245: Benedictur appears in different handwriting
