@@ -1,1 +1,3 @@
-Page 245: Benedictur appears in different handwriting
+Page 190: _Et ab homino_(?) appears in different handwriting, possible erasure at start of line.
+Page 224
+Page 245: _Benedictur _appears in different handwriting
