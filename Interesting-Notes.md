@@ -14,6 +14,7 @@
 
 -135 Speaker change to "IR" in black - not orange - ink
 
+- Page 224: Different hand
 
 -Page 259 Includes Feria IIII and Feria VI. Feria V is absent. 
 
