@@ -31,4 +31,5 @@
 -Page 428, After 10 pages of possible call-and-response, 428 is all in orange ink. Moreover, from here on out the neumes are either not present or in the margin (with exceptions: 434-435)
 
 -Page 272, on e-codices this page is labeled as 272, but the number on the upper right-hand corner of the page labels the page as 268.
+
        --Page 274, the same situation occurs, this time 274 is labeled 270 in the upper corner
