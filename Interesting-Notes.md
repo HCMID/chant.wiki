@@ -8,13 +8,13 @@
     -
 -Page 87: "Introibo ad altare" appears at the end of a section as opposed to the beginning, which is what the text suggests.
 
--111 weird figure-8/p-shaped symbol. 
+-Page 111 weird figure-8/p-shaped symbol. 
 
--126 "ET PLAC"; 153 "ET IMMIS"; 156 "BENEDICTUS"
+-Page 126 "ET PLAC"; 153 "ET IMMIS"; 156 "BENEDICTUS"
 
--135 Speaker change to "IR" in black - not orange - ink
+-Page 135 Speaker change to "IR" in black - not orange - ink
 
-- Page 224: Different hand
+-Page 224: Different hand
 
 -Page 259 Includes Feria IIII and Feria VI. Feria V is absent. 
 
@@ -28,4 +28,6 @@
 
 -Page 249, missing page before this one
 
-After 10 pages of possible call-and-response, 428 is all in orange ink. Moreover, from here on out the neumes are either not present or in the margin (with exceptions: 434-435)
+-Page 428, After 10 pages of possible call-and-response, 428 is all in orange ink. Moreover, from here on out the neumes are either not present or in the margin (with exceptions: 434-435)
+
+-Page 272, on e-codices this page is labeled as 272, but the number on the upper right-hand corner of the page labels the page as 268.
