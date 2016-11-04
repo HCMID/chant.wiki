@@ -35,3 +35,5 @@
        --Page 274, the same situation occurs, this time 274 is labeled 270 in the upper corner
 
        --Page 230, the same situation, 230 is labeled as 226 in the upper corner
+
+-Page 276, line 5, weird symbol in neumes
