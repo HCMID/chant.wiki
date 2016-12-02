@@ -7,9 +7,9 @@
     - p for post
 
 #Notes on Specific Pages
-- Page 87: "Introibo ad altare" appears at the end of a section as opposed to the beginning, which is what the text suggests.
+- *Page 87*: "Introibo ad altare" appears at the end of a section as opposed to the beginning, which is what the text suggests.
 
-- Page 111 weird figure-8/p-shaped symbol. 
+- **Page 111** weird figure-8/p-shaped symbol. 
 
 - Page 126 "ET PLAC"; 153 "ET IMMIS"; 156 "BENEDICTUS"
 
