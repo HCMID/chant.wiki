@@ -42,3 +42,4 @@
 
 #Books:
 - Paleographie Gregorienne:  the list of neumes on page 299 (at the beginning of chapter XII)
+- Gregorian Semiology: page 68 (Chapter 8)
