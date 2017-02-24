@@ -38,3 +38,7 @@
 - Page 428: After 10 pages of possible call-and-response, 428 is all in orange ink. Moreover, from here on out the neumes are either not present or in the margin (with exceptions: 434-435)
 
 - Page 546: features Greek in orange, below a line of Latin in orange.
+
+
+#Books:
+- Paleographie Gregorienne:  the list of neumes on page 299 (at the beginning of chapter XII)
