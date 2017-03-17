@@ -4,7 +4,7 @@ Welcome to the chant wiki!
 
 
 
-## Phases of work##
+## Phases of work
 
 We will work on one physical page at a time. For each page, we will:
 
