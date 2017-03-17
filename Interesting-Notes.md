@@ -39,6 +39,7 @@
 
 - Page 546: features Greek in orange, below a line of Latin in orange.
 
+- Page 397: good test page for looking at neumes
 
 #Books:
 - Paleographie Gregorienne:  the list of neumes on page 299 (at the beginning of chapter XII)
