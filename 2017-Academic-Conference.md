@@ -31,3 +31,43 @@
 - Makes it possible to compare this manuscript
 
 - Modern _Graduale Triplex_ directly based on this manuscript
+
+_INSERT IMAGE_
+
+---
+## OUR MANUSCRIPT
+_INSERT IMAGE_
+
+- Einsiedeln, Stiftsbibliothek, Codex 121
+
+- From Einsiedeln, Switzerland
+---
+## MORE ABOUT OUR MANUSCRIPT
+
+- Oldest surviving neumed Mass antiphonary
+
+- Neumes – ancient form of musical notation
+
+- Antiphonary – A songbook of Mass Proper chants, starting at Advent
+---
+## NEUME STYLES
+
+_INSERT IMAGE_
+
+---
+## INTERESTING THINGS OF NOTE
+
+_INSERT IMAGE_
+
+- Long strings of vowels stand for words
+---
+## FUTURE PLANS
+
+- Complete digital edition of Einseideln 121
+
+* Further research in:
+* Intra-manuscript consistency
+* Catalogue of anomalies
+* Palaeographic neume table
+
+- Cross-referencing manuscripts
