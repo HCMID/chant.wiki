@@ -21,4 +21,13 @@
 
 - Diplomatic - recording exactly what’s in the text (not critical edition) 
 
+---
+## WHY DOES IT MATTER?
 
+- Makes this manuscript accessible to everyone
+
+- Makes this manuscript permanent 
+
+- Makes it possible to compare this manuscript
+
+- Modern _Graduale Triplex_ directly based on this manuscript
