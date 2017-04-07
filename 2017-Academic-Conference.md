@@ -4,10 +4,10 @@ three or more hyphens:
 
 ----
 
-##Other heading
+## Other heading
 
 - list
 - list
 - list
 
-[link to Google](google.com)
+[link to Google](http://google.com)
