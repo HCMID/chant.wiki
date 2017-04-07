@@ -63,7 +63,7 @@ _INSERT IMAGE_
 
 - https://github.com/HCMID/chant
 
-- http://www.e-codices.unifr.ch/en/searchresult /list/one/sbe/0121
+- http://www.e-codices.unifr.ch/en/searchresult/list/one/sbe/0121
 
 - http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:ecod:einsiedeln121img 
 
