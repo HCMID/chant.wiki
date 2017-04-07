@@ -16,6 +16,7 @@ three or more hyphens:
 ## WHO ARE WE?
 
 -Two Classics majors, one Art History major, one Ancient Civilizations major, one Computer Science minor, one Teacher Education Program student, two Holy Cross students, and one Clark student.
+
 -Open to everyone (always recruiting!)
 ---
 ## WHAT DO WE DO?
