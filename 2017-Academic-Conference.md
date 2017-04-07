@@ -1,35 +1,27 @@
 # Neumes and Notations
 
 - Julia Spiegel
-
 - Allyn Waller
-
 - Toni Armstrong
 
 ---
 ## WHO ARE WE?
 
 - Two Classics majors, one Art History major, one Ancient Civilizations major, one Computer Science minor, one Teacher Education Program student, two Holy Cross students, and one Clark student.
-
 - Open to everyone (always recruiting!)
 ---
 ## WHAT DO WE DO?
 
 - We use high-quality digital photography to **produce a digital, diplomatic edition** of our text.
-
 - Digital - computer searchable, easy to compare with other manuscripts, citable
-
 - Diplomatic - recording exactly what’s in the text (not critical edition) 
 
 ---
 ## WHY DOES IT MATTER?
 
 - Makes this manuscript accessible to everyone
-
 - Makes this manuscript permanent 
-
 - Makes it possible to compare this manuscript
-
 - Modern _Graduale Triplex_ directly based on this manuscript
 
 _INSERT IMAGE_
@@ -39,15 +31,12 @@ _INSERT IMAGE_
 _INSERT IMAGE_
 
 - Einsiedeln, Stiftsbibliothek, Codex 121
-
 - From Einsiedeln, Switzerland
 ---
 ## MORE ABOUT OUR MANUSCRIPT
 
 - Oldest surviving neumed Mass antiphonary
-
 - Neumes – ancient form of musical notation
-
 - Antiphonary – A songbook of Mass Proper chants, starting at Advent
 ---
 ## NEUME STYLES
@@ -69,3 +58,13 @@ _INSERT IMAGE_
    - Catalogue of anomalies
    - Palaeographic neume table
 - Cross-referencing manuscripts
+---
+## FOLLOW US ONLINE
+
+- https://github.com/HCMID/chant
+
+- http://www.e-codices.unifr.ch/en/searchresult /list/one/sbe/0121
+
+- http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:ecod:einsiedeln121img 
+
+- http://classics.me.holycross.edu/2016/02/09/bringing-10th-century-gregorian-chant-to-life/ 
