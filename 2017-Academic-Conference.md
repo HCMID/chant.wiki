@@ -1,5 +1,11 @@
 # Neumes and Notations
 
+- Julia Spiegel
+
+- Allyn Waller
+
+- Toni Armstrong
+
 ---
 ## WHO ARE WE?
 
