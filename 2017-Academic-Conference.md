@@ -64,10 +64,8 @@ _INSERT IMAGE_
 ## FUTURE PLANS
 
 - Complete digital edition of Einseideln 121
-
-* Further research in:
-* Intra-manuscript consistency
-* Catalogue of anomalies
-* Palaeographic neume table
-
+- Further research in:
+   - Intra-manuscript consistency
+   - Catalogue of anomalies
+   - Palaeographic neume table
 - Cross-referencing manuscripts
