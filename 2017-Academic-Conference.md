@@ -36,7 +36,7 @@
 ## MORE ABOUT OUR MANUSCRIPT
 
 - Oldest surviving neumed Mass antiphonary
-- Neumes – ancient form of musical notation
+- Neumes – Ancient form of musical notation
 - Antiphonary – A songbook of Mass Proper chants, starting at Advent
 ---
 ## NEUME STYLES
