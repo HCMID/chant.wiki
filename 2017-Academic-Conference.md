@@ -24,11 +24,11 @@
 - Makes it possible to compare this manuscript
 - Modern _Graduale Triplex_ directly based on this manuscript
 
-_INSERT IMAGE_
+![Graduale Triplex](https://raw.githubusercontent.com/HCMID/chant/master/CHant1.jpg)
 
 ---
 ## OUR MANUSCRIPT
-![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/CHant1.jpg)
+![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/Page.jpg)
 
 - Einsiedeln, Stiftsbibliothek, Codex 121
 - From Einsiedeln, Switzerland
@@ -41,12 +41,12 @@ _INSERT IMAGE_
 ---
 ## NEUME STYLES
 
-_INSERT IMAGE_
+![Chant example](https://raw.githubusercontent.com/HCMID/chant/master/index.png)
 
 ---
 ## INTERESTING THINGS OF NOTE
 
-_INSERT IMAGE_
+![Long strings of vowels](https://raw.githubusercontent.com/HCMID/chant/master/Chant2.jpg)
 
 - Long strings of vowels stand for words
 ---
