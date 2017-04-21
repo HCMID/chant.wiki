@@ -12,7 +12,7 @@
 ---
 ## WHAT DO WE DO?
 
-- We use high-quality digital photography to **produce a digital, diplomatic edition** of our text.
+- We use high-quality digital photography to produce a **digital, diplomatic edition** of our text.
 - Digital - computer searchable, easy to compare with other manuscripts, citable
 - Diplomatic - recording exactly what’s in the text (not critical edition) 
 
