@@ -1,8 +1,8 @@
 # Neumes and Notations
 
+- Toni Armstrong
 - Julia Spiegel
 - Allyn Waller
-- Toni Armstrong
 
 ---
 ## WHO ARE WE?
