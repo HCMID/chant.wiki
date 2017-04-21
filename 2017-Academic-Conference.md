@@ -1,55 +1,72 @@
 # Neumes and Notations
 
-- Toni Armstrong
-- Julia Spiegel
-- Allyn Waller
+Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ---
+
 ## WHO ARE WE?
 
 - Two Classics majors, one Art History major, one Ancient Civilizations major, one Computer Science minor, one Teacher Education Program student, two Holy Cross students, and one Clark student.
 - Open to everyone (always recruiting!)
+
 ---
+
+
 ## WHAT DO WE DO?
 
 - We use high-quality digital photography to produce a **digital, diplomatic edition** of our text.
 - Digital - computer searchable, easy to compare with other manuscripts, citable
-- Diplomatic - recording exactly what’s in the text (not critical edition) 
+- Diplomatic - recording exactly what’s in the text (not critical edition)
 
 ---
+
 ## WHY DOES IT MATTER?
 
 - Makes this manuscript accessible to everyone
-- Makes this manuscript permanent 
+- Makes this manuscript permanent
 - Makes it possible to compare this manuscript
 - Modern _Graduale Triplex_ directly based on this manuscript
 
 ![Graduale Triplex](https://raw.githubusercontent.com/HCMID/chant/master/CHant1.jpg)
 
 ---
+
 ## OUR MANUSCRIPT
-![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/Page.jpg)
+
 
 - Einsiedeln, Stiftsbibliothek, Codex 121
 - From Einsiedeln, Switzerland
+
 ---
+
+
+![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/Page.jpg)
+
+
+---
+
 ## MORE ABOUT OUR MANUSCRIPT
 
 - Oldest surviving neumed Mass antiphonary
 - Neumes – Ancient form of musical notation
 - Antiphonary – A songbook of Mass Proper chants, starting at Advent
+
 ---
+
 ## NEUME STYLES
 
 ![Chant example](https://raw.githubusercontent.com/HCMID/chant/master/index.png)
 
 ---
+
 ## INTERESTING THINGS OF NOTE
 
 ![Long strings of vowels](https://raw.githubusercontent.com/HCMID/chant/master/Chant2.jpg)
 
 - Long strings of vowels stand for words
+
 ---
+
 ## FUTURE PLANS
 
 - Complete digital edition of Einseideln 121
@@ -58,13 +75,15 @@
    - Catalogue of anomalies
    - Palaeographic neume table
 - Cross-referencing manuscripts
+
 ---
+
 ## FOLLOW US ONLINE
 
 - https://github.com/HCMID/chant
 
 - http://www.e-codices.unifr.ch/en/searchresult/list/one/sbe/0121
 
-- http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:ecod:einsiedeln121img 
+- http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:ecod:einsiedeln121img
 
-- http://classics.me.holycross.edu/2016/02/09/bringing-10th-century-gregorian-chant-to-life/ 
+- http://classics.me.holycross.edu/2016/02/09/bringing-10th-century-gregorian-chant-to-life/
