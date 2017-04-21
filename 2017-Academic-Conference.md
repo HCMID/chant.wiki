@@ -28,7 +28,7 @@ _INSERT IMAGE_
 
 ---
 ## OUR MANUSCRIPT
-_INSERT IMAGE_
+![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/CHant1.jpg)
 
 - Einsiedeln, Stiftsbibliothek, Codex 121
 - From Einsiedeln, Switzerland
