@@ -14,7 +14,7 @@ We will work on one physical page at a time. For each page, we will:
 - Create a visual inventory of neumes on the page.
 - (Perhaps also edit the neumes in a modern notation?)
 
-![chant Picture](https://github.com/HCMID/chant/blob/master/CHant1.jpg)
+![chant Picture](https://raw.githubusercontent.com/HCMID/chant/master/CHant1.jpg)
 
 
 [paleo]: https://github.com/neelsmith/chant/wiki/Paleographic-Inventory
