@@ -79,6 +79,12 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ---
 
+## "ALLELUIA" SHORTHAND
+
+![Alleluia](https://raw.githubusercontent.com/HCMID/change/master/e-codices_sbe-0121_483_max.jpg)
+
+---
+
 ## FUTURE PLANS
 
 - Complete digital edition of Einseideln 121
