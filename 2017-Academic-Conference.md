@@ -61,6 +61,14 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ## CREATING A VIRGAPES
 
+- An alphabet of neumes
+
+- Format: numberOfPitches.IDNumber.Episema.Liquescence
+
+- Example: 1.0.0.0 - virga
+
+- 1.1.0.0 - pes
+
 ---
 
 ## INTERESTING THINGS OF NOTE
