@@ -59,7 +59,7 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ---
 
-##Creating a virgapes
+## CREATING A VIRGAPES
 
 ---
 
