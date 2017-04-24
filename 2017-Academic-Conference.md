@@ -81,7 +81,7 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ## "ALLELUIA" SHORTHAND
 
-![Alleluia](https://raw.githubusercontent.com/HCMID/change/master/e-codices_sbe-0121_483_max.jpg)
+![Alleluia](https://raw.githubusercontent.com/HCMID/chant/e-codices_sbe-0121_483_max.jpg)
 
 ---
 
