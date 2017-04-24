@@ -55,7 +55,7 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ## NEUME STYLES
 
-![Chant example](https://raw.githubusercontent.com/HCMID/chant/master/index.png)
+![Neume Chart](https://raw.githubusercontent.com/HCMID/chant/master/neume%20chart.jpg)
 
 ---
 
