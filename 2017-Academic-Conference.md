@@ -40,7 +40,7 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 ---
 
 
-![Our Manuscript](https://raw.githubusercontent.com/HCMID/chant/master/Page.jpg)
+![Puer Natus Est picture](https://raw.githubusercontent.com/HCMID/chant/master/Puer%20Natus%20Est%20picture.jpg)
 
 
 ---
