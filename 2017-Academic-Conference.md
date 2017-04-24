@@ -69,6 +69,8 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 - 1.1.0.0 - pes
 
+![Virgapes](https://raw.githubusercontent.com/HCMID/chant/master/Virgapes.jpg)
+
 ---
 
 ## INTERESTING THINGS OF NOTE
