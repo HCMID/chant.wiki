@@ -1,60 +1,60 @@
-- 3
-- 5
-- 7
-- 10
-- 14
-- 23
-- 25
-- 27
-- 30
-- 33
-- 39
-- 42
-- 44
-- 49
-- 50
-- 57
-- 66
-- 67
-- 74 
-- 75
-- 77
-- 79
-- 93
-- 99
-- 108
-- 111 (long string of vowels with "canae" in the middle, separated by spaces)
-- 113
-- 115
-- 120
-- 122
-- 123
-- 128
-- 129
-- 131
-- 137
-- 138
-- 140
-- 143
-- 145
-- 147
-- 150
-- 151
-- 154
-- 159
-- 164
-- 168
-- 172
-- 175
-- 178
-- 180
-- 186
-- 188
-- 191
-- 206
-- 220
-- 223
-- 225 
+- 3: eeieuieuoeoe
+- 5: eueuouioeooeaeaei
+- 7: eauaaeiiaiiaeao
+- 10: oiaeieoeaauueuauia
+- 14: eiiaeieeieuieuoeoe
+- 23: eeaeeiuoeuoieaueuieiiaiaieo
+- 25: eueueeeouieiaiuiaia
+- 27: eaieoeiuueiuueoiuoiuie
+- 30: oioaiuouuquiaiaiiaei
+- 33: auaiiiaiauaineeoii
+- 39: eoieioioeaeeoiiuoaiie
+- 42: aaiaieeoeuuiuieaea
+- 44: oieaieoiaueuiieius
+- 49: eoeiuueiuueoiue
+- 50: iuuueiaeuiiauaiioei
+- 57: eooieaauiieoiieaeoia
+- 66: auaiiiaiauaieeoii
+- 67: eaaeeuiuaeuae
+- 74: oiueaauuiuaeeioiioeaoeu 
+- 75: eueuouioeooeaeaei
+- 77: oiaeuiauaiuooiaeaueoeuoie
+- 79: oiaoeaoiioioaaeeueeaaeeuieua
+- 93: euieeeeioiaieouaiaea
+- 99: iuoioaiiiio
+- 108: eaiaiaeaeuieoiooeue
+- 111: aiuoucanaeoiooiea
+- 113: aiaiaeaeueuieoiooeu
+- 115: auieaeiieaaieoeoa
+- 120: eaieuueioioeaoiiabos
+- 122: uiaioeaeaueaeiebo
+- 123: uoeuoauaeeeiiauaoiiame
+- 128: iaeaieeeeaioemeam
+- 129: aaoiaeieoeaauueuauiaiaeu
+- 131: eaiaiaeaeueuieoiooeueam
+- 137: iaeaieeeeaioemeam
+- 138: eaioouaieeuiuuiauaieame
+- 140: ouueueeeaieaeaeeaieaoie
+- 143: aeuaeeauieoiaioeaueueo
+- 145: oaooeiaeeauieoemeam
+- 147: iiuaeiauiiiouoiiiim
+- 150: uueiieiaeuaiee
+- 151: ieeiaioeeaeouauuaoeiiu
+- 154: oioioieoeeeaueuioemeo
+- 159: aaoiaeieoeaauueiuauiaiaeu
+- 164: uuuaeiiieouaiieiii
+- 168: iiiieioaieoiauiea
+- 172: iueaoiuiaeueueeuiueu
+- 175: iiaeeioiioeaoeius
+- 178: eaioouaieeuiuuauaieae
+- 180: eueieieaeeeeiiioeaaueea
+- 186: aeaeoueaeueouieeeuu
+- 188: oiiuiaeuuuuuueoeieeau
+- 191: aioeeaeaoeuaeeia
+- 206: eioeeaeeueioemeam
+- 220: ouueueeeaiiaeaeeaieaoiei
+- 223: aeua, aeuia (2)
+- 225: aeua, aeuia (5), auoioouiaeeoiacob 
 
 227 (3 total: 2 in a row "aeuia", 1 further down page), 228, 229 (4 total: 3 in a row "aeuia", 1 in the next row), 231 (7 on one page, all "aeuia"), 232 (3 on one page "aeuia"), 233 (7 on one page: 6 "aeuia", 1 long string), 234, 238, 242 (5 total: 4 "aeuia", 1 long string), 243, 245 (4 total: 3 "aeuia", 1 long string), 246, 249 (3 total: 2 "aeuia", 1 long string), 251 (1 "aeuia"), 252 (3 total: 2 "aeuia", 1 long string), 254, 255 (2 on one page), 257 (7 "aeuia" on one page), 258 ( 8 total: 5 "aeuia", 3 long strings), 259 (5 total: 4 "aeuia", 1 long string), 260 (12 total: 11 "aeuia", 1 long string), 261 (4 total: 3 "aeuia", 1 long string),  
 
