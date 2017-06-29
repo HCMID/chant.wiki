@@ -1,29 +1,16 @@
-- 3: eeieuieuoeoe
-- 5: eueuouioeooeaeaei
-- 7: eauaaeiiaiiaeao
-- 10: oiaeieoeaauueuauia
-- 14: eiiaeieeieuieuoeoe
-- 23: eeaeeiuoeuoieaueuieiiaiaieo
-- 25: eueueeeouieiaiuiaia
-- 27: eaieoeiuueiuueoiuoiuie
-- 30: oioaiuouuquiaiaiiaei
-- 33: auaiiiaiauaineeoii
-- 39: eoieioioeaeeoiiuoaiie
-- 42: aaiaieeoeuuiuieaea
-- 44: oieaieoiaueuiieius
-- 49: eoeiuueiuueoiue
-- 50: iuuueiaeuiiauaiioei
-- 57: eooieaauiieoiieaeoia
-- 66: auaiiiaiauaieeoii
-- 67: eaaeeuiuaeuae
-- 74: oiueaauuiuaeeioiioeaoeu 
-- 75: eueuouioeooeaeaei
-- 77: oiaeuiauaiuooiaeaueoeuoie
-- 79: oiaoeaoiioioaaeeueeaaeeuieua
-- 93: euieeeeioiaieouaiaea
-- 99: iuoioaiiiio
-- 108: eaiaiaeaeuieoiooeue
-- 111: aiuoucanaeoiooiea
+- 3: eeieuieuoeoe                                               - 5: eueuouioeooeaeaei
+- 7: eauaaeiiaiiaeao                                            - 10: oiaeieoeaauueuauia
+- 14: eiiaeieeieuieuoeoe                                        - 23: eeaeeiuoeuoieaueuieiiaiaieo
+- 25: eueueeeouieiaiuiaia                                       - 27: eaieoeiuueiuueoiuoiuie
+- 30: oioaiuouuquiaiaiiaei                                      - 33: auaiiiaiauaineeoii
+- 39: eoieioioeaeeoiiuoaiie                                     - 42: aaiaieeoeuuiuieaea
+- 44: oieaieoiaueuiieius                                        - 49: eoeiuueiuueoiue
+- 50: iuuueiaeuiiauaiioei                                       - 57: eooieaauiieoiieaeoia
+- 66: auaiiiaiauaieeoii                                         - 67: eaaeeuiuaeuae
+- 74: oiueaauuiuaeeioiioeaoeu                                   - 75: eueuouioeooeaeaei
+- 77: oiaeuiauaiuooiaeaueoeuoie                                 - 79: oiaoeaoiioioaaeeueeaaeeuieua
+- 93: euieeeeioiaieouaiaea                                      - 99: iuoioaiiiio
+- 108: eaiaiaeaeuieoiooeue                                     - 111: aiuoucanaeoiooiea
 - 113: aiaiaeaeueuieoiooeu
 - 115: auieaeiieaaieoeoa
 - 120: eaieuueioioeaoiiabos
