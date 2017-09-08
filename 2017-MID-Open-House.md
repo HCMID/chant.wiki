@@ -1,15 +1,6 @@
-# Neumes and Notations
+# Building a Virgapes 
 
 Toni Armstrong, Nick Guarricino,  Allyn Waller
-
----
-
-
-## WHAT DO WE DO?
-
-- We use high-quality digital photography to produce a **digital, diplomatic edition** of our text.
-- Digital - computer searchable, easy to compare with other manuscripts, citable
-- Diplomatic - recording exactly what’s in the text (not critical edition)
 
 ---
 
@@ -62,6 +53,13 @@ Toni Armstrong, Nick Guarricino,  Allyn Waller
    - Catalogue of anomalies
    - Palaeographic neume table
 - Create set of standards for Virgapes 
+
+---
+
+## CONFERENCE PROPOSALS
+
+   - International Congress on Medieval Studies (May 2018, Kalamazoo)
+   - Digital Humanities Conference (2018, Mexico City)
 
 ---
 
