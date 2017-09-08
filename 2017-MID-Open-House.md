@@ -58,3 +58,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
    - International Congress on Medieval Studies (May 2018, Kalamazoo)
    - Digital Humanities Conference (June 2018, Mexico City)
+
+---
+
+## JOIN US!
