@@ -26,7 +26,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 --- 
 
-## NEUME STYLES
+## NEUMES
 
 ![Neume Chart](https://raw.githubusercontent.com/HCMID/chant/master/neume%20chart.jpg)
 
