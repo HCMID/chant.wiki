@@ -48,10 +48,8 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ## THIS YEAR
 
-- Further research in:
-   - Intra-manuscript consistency
-   - Catalogue of anomalies
-   - Palaeographic neume table
+- Palaeographic neume table
+- Cross-referenced digital text with linked text, neumes, and images
 - Create set of standards for Virgapes 
 
 ---
@@ -59,16 +57,4 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 ## CONFERENCE PROPOSALS
 
    - International Congress on Medieval Studies (May 2018, Kalamazoo)
-   - Digital Humanities Conference (2018, Mexico City)
-
----
-
-## FOLLOW US ONLINE
-
-- https://github.com/HCMID/chant
-
-- http://www.e-codices.unifr.ch/en/searchresult/list/one/sbe/0121
-
-- http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:ecod:einsiedeln121img
-
-- http://classics.me.holycross.edu/2016/02/09/bringing-10th-century-gregorian-chant-to-life/
+   - Digital Humanities Conference (June 2018, Mexico City)
