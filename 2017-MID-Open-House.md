@@ -1,6 +1,6 @@
 # Building a Virgapes 
 
-Toni Armstrong, Nick Guarricino,  Allyn Waller
+Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
