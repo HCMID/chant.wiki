@@ -1,0 +1,35 @@
+The “Virgapes” Digital Neume Alphabet
+Allyn Waller, Nick Guarracino, and Members of Holy Cross Latin Chant Research Group
+
+In order to create a complete digital diplomatic edition of Codex 121 (Einsideln, Stiftsbibliothek), we have developed a method for digitally encoding neumes.  Our system makes it possible to create a digital edition of chants which includes neumes in the searchable text. 
+
+This set of standards meets the currently unfilled need for a method for digitally recording any style of neume.  The virgapes system is searchable and open-access. It is flexible and able to expand to include new or manuscript-specific neumes. It is publically available online under a Creative Commons Noncommercial Attribute Share-Alike license (?) via GitHub.  It is named virgapes for the first two one-note neumes, virga (1.0.0.0) and punctum (1.1.0.0).   
+Though we have produced a neume citation scheme from St. Gall neumes and Codex 121, this standard is useable across neume styles and different hands.  With this system, it is possible to find the longest group of neumes which repeat, or the longest melisma.  It is possible to compare the neumes in one manuscript to those in another.  Neumes and text are linked to each other under this system, and so it is possible to search for correlations between neume patterns and vowels.  It is possible to sort for liquescence and episema to search for ** With this system, patterns of neumes could be sorted into a neume concordance.  
+
+The “virgapes” system is based on a four part code. For example, the virga neume is encoded as 1.0.0.0.  The 1 represents *, the first 0 *, the second is for episma, and the final 0 for liquescence.  This system, along with a set of standards for recording, allows for reproduction despite style, hand, and manuscript.  The four-part format is computer-searchable because **ALLYN help idk computer programming 
+
+Approach to the problem
+Significance
+
+Things to include:
+- Flexible, expandable “virgapes”
+- Digital - Separates content from physical item
+- Searchable
+- “Find the longest melisma” or “Find longest segment of neumes which repeats”
+- Retrieval
+- Find neumes for St. Christopher’s feast day
+- Open-Access
+- Anyone can use this to conduct research
+- Reproducible
+
+Includes:
+- Paleography
+- Standards
+- General
+- Read left-to-right, then add significative letters above before neume, significative letters located below neume transcribed after neume (cf Perseus Greek)
+- For adding new notations
+- Accounts for:
+- Different styles of neumes (not just St. Gall)
+- Episema
+- Liquescence
+- Significative/Romanian letters
