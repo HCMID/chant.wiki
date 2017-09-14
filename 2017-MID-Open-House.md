@@ -52,6 +52,8 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 - Cross-referenced digital text with linked text, neumes, and images
 - Create set of standards for Virgapes 
 
+![Virgapes](https://raw.githubusercontent.com/HCMID/chant/master/Virgapes.jpg)
+
 ---
 
 ## CONFERENCE PROPOSALS
