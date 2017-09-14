@@ -4,7 +4,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
-## OUR MANUSCRIPT
+## Our Manuscript
 
 
 - Einsiedeln, Stiftsbibliothek, Codex 121
@@ -18,7 +18,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
-## MORE ABOUT OUR MANUSCRIPT
+## More About Our Manuscripts
 
 - Oldest surviving neumed Mass antiphonary
 - Neumes – Ancient form of musical notation
@@ -26,13 +26,13 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 --- 
 
-## NEUMES
+## Neumes
 
 ![Neume Chart](https://raw.githubusercontent.com/HCMID/chant/master/neume%20chart.jpg)
 
 ---
 
-## CREATING A VIRGAPES
+## Creating a Virgapes
 
 - An alphabet of neumes
 
@@ -46,7 +46,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
-## THIS YEAR
+## This Year
 
 - Palaeographic neume table
 - Cross-referenced digital text with linked text, neumes, and images
@@ -56,7 +56,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
-## CONFERENCE PROPOSALS
+## Conference Proposals
 
    - International Congress on Medieval Studies (May 2018, Kalamazoo)
    - Digital Humanities Conference (June 2018, Mexico City)
@@ -64,3 +64,5 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 ---
 
 ## JOIN US!
+
+(Our only prerequisite is a working knowledge of the English alphabet.)
