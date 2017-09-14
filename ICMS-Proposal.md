@@ -8,9 +8,10 @@ It is named virgapes for the first two one-note neumes, virga (1.0.0.0) and punc
  
 Though we have produced a neume citation scheme from St. Gall neumes and Codex 121, this standard is usable across neume styles and different hands.  With this system, it is possible to find the longest group of neumes which repeat, or the longest melisma.  It is possible to compare the neumes in one manuscript to those in another.  Neumes and text are linked to each other under this system, and so it is possible to search for correlations between neume patterns and vowels.  It is possible to sort for liquescence and episema to search for ** With this system, patterns of neumes could be sorted into a neume concordance.  
 
-The “virgapes” system is based on a four part code. For example, the virga neume is encoded as 1.0.0.0.  The 1 represents *, the first 0 *, the second is for episma, and the final 0 for liquescence.  This system, along with a set of standards for recording, allows for reproduction despite style, hand, and manuscript.  The four-part format is computer-searchable because **ALLYN help idk computer programming 
+The “virgapes” system is based on a four part code. For example, the virga neume is encoded as 1.0.0.0.  The first numeral represents the number of pitches in the neume. The second represents the ID code for that neume within the group of neumes with the same number of pitches (distinguishing a virga from a pes, for example). The third represents the presence of an episma, and the final one for liquescence.  This system, along with a set of standards for recording, allows for reproduction despite style, hand, and manuscript.  The four-part format is computer-searchable because **ALLYN help idk computer programming 
 
 Approach to the problem
+
 Significance
 
 Things to include:
