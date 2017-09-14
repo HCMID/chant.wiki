@@ -1,4 +1,4 @@
-# Building a Virgapes 
+# Chant Manuscripts
 
 Toni Armstrong, Nick Guarracino,  Allyn Waller
 
