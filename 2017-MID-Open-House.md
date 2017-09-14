@@ -65,4 +65,4 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ## JOIN US!
 
-(Our only prerequisite is a working knowledge of the English alphabet.)
+Our only prerequisite is a working knowledge of the English alphabet.
