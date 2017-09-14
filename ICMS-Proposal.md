@@ -1,14 +1,25 @@
-The “Virgapes” Digital Neume Alphabet
-Allyn Waller, Nick Guarracino, and Members of Holy Cross Latin Chant Research Group
 
-In current manuscript research, neumes are represented graphically. Although this is true to the manuscript tradition of scribing texts by hand in a codex, it does not take advantage of the many benefits possible through representing the neumes digitally. Wouldn't it be nice to be able to list melismas by length, or to easily find out if a musical sequence appears again in a text? Wouldn't it be nice to be able to automatically compare melodies across manuscripts?
+### Editing Manuscripts with Neumes Using the  "Virgapes" Digital Neume Alphabet
 
-We have devised a system for digitally transcribing neumes in a format that is flexible, searchable, and machine-readable. This format will allow research into neumes to be quicker, easier, and easily reproduced. This set of standards is free and openly licensed. It is flexible and able to expand to include new or manuscript-specific neumes. 
-It is named virgapes for the first two one-note neumes, virga (1.0.0.0) and punctum (1.1.0.0).  
- 
-Though we have produced a neume citation scheme from St. Gall neumes and Codex 121, this standard is usable across neume styles and different hands.  With this system, it is possible to find the longest group of neumes which repeat, or the longest melisma.  It is possible to compare the neumes in one manuscript to those in another.  Neumes and text are linked to each other under this system, and so it is possible to search for correlations between neume patterns and vowels.  It is possible to sort for liquescence and episema to search for ** With this system, patterns of neumes could be sorted into a neume concordance.  
+>Neel Smith, Allyn Waller, Nick Guarracino, Julia Spiegel (all College of the Holy Cross), Toni Armstrong (Clark University)
 
-The “virgapes” system is based on a four part code. For example, the virga neume is encoded as 1.0.0.0.  The first numeral represents the number of pitches in the neume. The second represents the ID code for that neume within the group of neumes with the same number of pitches (distinguishing a virga from a pes, for example). The third represents the presence of an episma, and the final one for liquescence.  This system, along with a set of standards for recording, allows for reproduction despite style, hand, and manuscript.  The four-part format is computer-searchable because **ALLYN help idk computer programming 
+In this paper, we present a new system for digitally encoding manuscripts with chant notated in neumes.  We show how we can use these editions to search for patterns such as the longest group of neumes which repeat, or the longest melisma, or explore correlations between neume patterns and the vowels of the corresponding text.
+
+We begin by aligning parallel diplomatic transcriptions of text and musical notation;  both transcriptions are indexed to manuscript pages and to visual evidence using canonical identifiers.  This cleanly separated design makes systematic querying of the transcribed neumes possible.  It also supports interactive browsing of automatically created views juxtaposing facsimiles with transcriptions.   By standardizing our representation of neumes, we can compare patterns across manuscripts.
+
+The key to digital search and manipulation of the editions is an "alphabet" for encoding neumes, which we call "Virgapes," named for the first two one-note neumes, *virga*  and *pes* (or *punctum*).   Each distinct neume is encoded with a unique four-part code indicating: 1. the number of pitches in the neume;  2. a unique identifier within the group of neumes with the same number of pitches (distinguishing a *virga* from a *pes*, for example);  3. the presence of an *episma*, and 4. liquescence.  This encoding system can be uniformly applied across manuscripts varying in style, hand, or the set of neumes used, and can easily be extended.  In the course of our work, we have defined encodings for the St. Gall neumes used in Einsiedeln codex 121:  the same principles can be applied to incorporate other neumes not appearing there.
+
+Our talk will illustrate querying of digital editions of neumes, including embedding of illustrations automatically generated from the high-quality public-domain photography of the e-codices project.
+
+The documentation of the Virgapes system and our work to date are freely available on github.  
+
+
+### Not included in ICMS submission
+
+The notes above this heading make a nice 1-page abstract.  The notes below are in case we want to keep them for developing this or other presentations.
+
+
+## Outline and notes (not part of the abstract)
 
 Approach to the problem
 
