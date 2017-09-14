@@ -1,7 +1,7 @@
 The “Virgapes” Digital Neume Alphabet
 Allyn Waller, Nick Guarracino, and Members of Holy Cross Latin Chant Research Group
 
-In current manuscript research, neumes are represented graphically. Although this is true to the manuscript tradition of scribing texts, it does not take advantage of the many benefits possible through representing the neumes digitally. Wouldn't it be nice to be able to list melismas by length, or to easily find out if a musical sequence appears again in a text? Wouldn't it be nice to be able to automatically compare melodies across manuscripts?
+In current manuscript research, neumes are represented graphically. Although this is true to the manuscript tradition of scribing texts by hand in a codex, it does not take advantage of the many benefits possible through representing the neumes digitally. Wouldn't it be nice to be able to list melismas by length, or to easily find out if a musical sequence appears again in a text? Wouldn't it be nice to be able to automatically compare melodies across manuscripts?
 
 We have devised a system for digitally transcribing neumes in a format that is flexible, searchable, and machine-readable. This format will allow research into neumes to be quicker, easier, and easily reproduced. This set of standards is free and openly licensed. It is flexible and able to expand to include new or manuscript-specific neumes. 
 It is named virgapes for the first two one-note neumes, virga (1.0.0.0) and punctum (1.1.0.0).  
