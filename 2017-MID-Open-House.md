@@ -40,7 +40,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 - Example: 1.0.0.0 - virga
 
-- 1.1.0.0 - pes
+- 1.1.0.0 - punctum
 
 ![Virgapes](https://raw.githubusercontent.com/HCMID/chant/master/Virgapes.jpg)
 
