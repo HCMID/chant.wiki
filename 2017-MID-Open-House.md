@@ -18,7 +18,7 @@ Toni Armstrong, Nick Guarracino,  Allyn Waller
 
 ---
 
-## More About Our Manuscripts
+## More About Our Manuscript
 
 - Oldest surviving neumed Mass antiphonary
 - Neumes – Ancient form of musical notation
