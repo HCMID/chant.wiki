@@ -19,3 +19,17 @@ _ neumes (with URN)
 - imagetoeinsfolio (folio<->imageURN indexing) OLD
 - imagetosgfolio (folio<->imageURN indexing) OLD
 - imagetotexteins (delete? Repeated indices page)
+# notes
+- illustrations
+  - chant1 (Puer natus est graduale triplex .jpg)
+  - chant2 (long string of vowels .jpg)
+  - Puer natus est (Puer natus est page .jpg) 
+  - Virgapes (neumes example .jpg)
+  - aeuia (example of aeuia .jpg)
+  - aeuia2 (another aeuia example .jpg)
+  - neume chart (neume chart .jpg)
+- einsiedeln-contents (chants in 121)
+# paleography
+-sg339paleo (index github<->sg339)
+#relations
+
