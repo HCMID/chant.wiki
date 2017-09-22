@@ -1,6 +1,6 @@
 # datasets
-+ neume-citation (collection of all)
-+ neumes (with URN)
+_ neume-citation (collection of all)
+_ neumes (with URN)
 # images
 + data
   -- scores (SG339 vs 121 neumes in modern notation)
