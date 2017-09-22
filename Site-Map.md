@@ -30,6 +30,14 @@ _ neumes (with URN)
   - neume chart (neume chart .jpg)
 - einsiedeln-contents (chants in 121)
 # paleography
--sg339paleo (index github<->sg339)
-#relations
-
+- sg339paleo (index github<->sg339)
+# relations
+- imagetosurface-eins121 
+- imagetosurface-sg339
+# scripts
+- imagecatalog (reorganize to image)
+- neumes-illustrations (view neume images)
+# surfaces
+- eins121 
+- sg339 
+# views
