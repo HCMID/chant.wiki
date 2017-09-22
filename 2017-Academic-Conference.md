@@ -4,14 +4,6 @@ Toni Armstrong, Julia Spiegel,  Allyn Waller
 
 ---
 
-## WHO ARE WE?
-
-- Two Classics majors, one Art History major, one Ancient Civilizations major, one Computer Science minor, one Teacher Education Program student, two Holy Cross students, and one Clark student.
-- Open to everyone (always recruiting!)
-
----
-
-
 ## WHAT DO WE DO?
 
 - We use high-quality digital photography to produce a **digital, diplomatic edition** of our text.
