@@ -3,7 +3,7 @@
 * neumes (with URN)
 # images
 * data
-* * scores (SG339 vs 121 neumes in modern notation)
+** scores (SG339 vs 121 neumes in modern notation)
 * inventory
 * * imgcollections (SG339 and 121 from e-codices)
 * eins121imgs (full images of eins121)
