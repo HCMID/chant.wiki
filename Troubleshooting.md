@@ -1,0 +1,1 @@
+If apm doesn't work on a Windows machine, go into "Settings", "Core Setting", and uncheck "Use proxy settings when calling APM". 
