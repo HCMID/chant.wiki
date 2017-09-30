@@ -1,5 +1,5 @@
 
-### Editing Manuscripts with Neumes Using the  "Virgapes" Digital Neume Alphabet
+### Editing Manuscripts with Neumes Using the  "Virgapes" Digital Neume Alphabet [[ICMS]]
 
 >Neel Smith, Allyn Waller, Nick Guarracino, Julia Spiegel (all College of the Holy Cross), Toni Armstrong (Clark University)
 
@@ -13,6 +13,18 @@ Our talk will illustrate querying of digital editions of neumes, including embed
 
 The documentation of the Virgapes system and our work to date are freely available on github.  
 
+
+## Editing Manuscripts with Neumes Using the "Virgapes" Digital Neume Alphabet [[POH]]
+
+In this project, we present a new system for digitally encoding Medieval manuscripts with chant marked with neumatic musical notation.  We show how we can use these editions to search for patterns such as the longest group of neumes which repeat, or the longest melisma, or to explore correlations between neume patterns and the vowels of the corresponding text.  
+
+We begin by aligning parallel transcriptions of text and musical notation; both transcripts are indexed to manuscript pages and to visual evidence using standard identifiers.  This design makes systematic querying of the transcribed neumes possible.  It also supports interactive browsing of automatically created views juxtaposing facsimiles with transcriptions.  This standard allows us to compare patterns across manuscripts.  
+
+The key to digital search and manipulation of the editions is an "alphabet" for encoding neumes, which we call "Virgapes," named for two one-note neumes, virga and pes. Each distinct neume is encoded with a unique four-part code indicating the number of pitches, and the presence of episma and liquescence. This encoding system can be uniformly applied across manuscripts varying in style, hand, or the set of neumes used, and can be extended. In the course of our work, we have defined encodings for St. Gall style neumes used in Einsiedeln codex 121: the same principles can be applied to other neumes in other manuscripts.
+
+Our poster will illustrate querying of digital editions of neumes, including embedding of illustrations automatically generated from the high-quality public-domain photography of the e-codices project.
+
+>The "Virgapes" system is groundbreaking in digitizing manuscripts; no other extant system has the flexibility, search and retrieval ability, and standardization*** of this system.  
 
 ### Not included in ICMS submission
 
