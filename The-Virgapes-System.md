@@ -6,6 +6,7 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
 
 [WIP]
 
+ - When encoding neumes, a space " " stands for seperation between syllables, a "-" connects neumes within a single syllable, and a "+" connects significative letters to the neumes they modify. 
  - Work left to right, [one syllable at a time]
  - Significative letters modifying a neume should be recorded [after] the neume they modify. Letters that appear over the main line of neumes should be recorded [before] letters that appear under the main line. 
  - Assume that neumes proceed in a continuous line, breaking when the scribe runs out of room
