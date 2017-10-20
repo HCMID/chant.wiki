@@ -6,7 +6,7 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
 
 [WIP]
 
- - When encoding neumes, a space " " stands for separation between syllables and "-" connects neumes within a single syllable.
+ - When encoding neumes, a space " " stands for separation between syllables and "-" connects neumes within a single syllable. A new line indicates a new word. 
  - Work left to right one syllable at a time
  - If a significative letter is directly above a neume then work from top to bottom 
  - Assume that neumes proceed in one continuous line, breaking when the scribe runs out of room
