@@ -27,3 +27,7 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
      URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.TEXT
 
      URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.NEUME
+
+# Encoding Rules #
+- <unclear> = mark unclear passages
+- <wip> = mark items to return to, should not appear in finished versions
