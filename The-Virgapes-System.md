@@ -30,6 +30,11 @@ notes whether a neume has episema, and if so, on which pitch
 
 ## Liquescence
 
+notes whether a neume has liquescence or not
+
+- '0' = no liquescence
+- '1' = liquescence
+
 # Standards for entering neumes #
 
 [WIP]
