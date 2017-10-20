@@ -10,3 +10,20 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
  - Work left to right one syllable at a time
  - If a significative letter is directly above a neume then work from top to bottom 
  - Assume that neumes proceed in one continuous line, breaking when the scribe runs out of room
+
+# URN system #
+
+### Occasion 
+
+- URN:CTS:CHANT:(TYPE-OF-CHANT-BOOK).(MANUSCRIPT).(FEAST-DAY).(CHANT)
+
+   URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.ADVENT_1.INTROIT
+
+
+### Text/Neumes
+
+- URN:CTS:CHANT:(TYPE-OF-CHANT-BOOK).(MANUSCRIPT).(CANTUS:ID).(TEXT/NEUME)
+
+    URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.TEXT
+
+    URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.NEUME
