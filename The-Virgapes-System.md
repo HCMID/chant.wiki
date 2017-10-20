@@ -10,7 +10,6 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
 number of pitches in neume
 
 - Punctum, for example, has one pitch, and is encoded as '1'
-
 - Roman characters are encoded with '0' for 0 pitches
 
 ## Id Number
@@ -21,6 +20,13 @@ distinguisher between neumes with the same pitches
 - Punctum vs. ***, for example, are '1' and '2'
 
 ## Episema
+
+notes whether a neume has episema, and if so, on which pitch
+
+- '0' = no episema
+- '1' = episema marked on first pitch
+- '2' = episema marked on second pitch
+- etc.
 
 ## Liquescence
 
