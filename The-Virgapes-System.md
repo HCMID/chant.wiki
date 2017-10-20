@@ -31,3 +31,8 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
 # Encoding Rules #
 - "unclear" = mark unclear passages
 - "wip" = mark items to return to, should not appear in finished versions
+
+# Standard Alphabet #
+- Set of letters: A B C D E F G H I L M N O P Q R S T U X
+- Uses "u" not "v"; "i" not "j"
+- Updated as needed 
