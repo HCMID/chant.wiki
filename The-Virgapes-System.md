@@ -2,6 +2,17 @@ The virgapes system assigns a unique identifier to every type of neume listed in
 
 For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pitch, is the first (of two) one-pitch neumes, and has no episema or liquescence. A liquescent virga would be encoded as 1.1.0.1. A virga with an episema would be encoded as 1.1.1.0. 
 
+# Language of Neume encoding #
+(pitch).(id_number).(episema).(liquescence)
+
+## Pitch
+
+## Id Number
+
+## Episema
+
+## Liquescence
+
 # Standards for entering neumes #
 
 [WIP]
