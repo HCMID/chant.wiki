@@ -17,7 +17,7 @@ number of pitches in neume
 distinguisher between neumes with the same pitches
 
 - Beginning with '1'
-- Punctum vs. ***, for example, are '1' and '2'
+- Punctum (1.1.0.0) vs. virga (1.2.0.0), for example, are '1' and '2'
 
 ## Episema
 
