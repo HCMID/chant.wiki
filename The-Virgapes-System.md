@@ -26,18 +26,18 @@ For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pi
 
 ### Occasion 
 
-- URN:CTS:CHANT:(TYPE-OF-CHANT-BOOK).(MANUSCRIPT).(FEAST-DAY).(CHANT)
+- urn:cts:chant:(type-of-chant-book).(manuscript).(feast-day).(chant)
 
-    URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.ADVENT_1.INTROIT
+    urn:cts:chant:antiphonary.einsiedeln121.advent_1.introit
 
 
 ### Text/Neumes
 
-- URN:CTS:CHANT:(TYPE-OF-CHANT-BOOK).(MANUSCRIPT).(CANTUS:ID).(TEXT/NEUME)
+- urn:cts:chant:(type-of-chant-book).(manuscript).(cantus_id).(text/neume)
 
-     URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.TEXT
+     urn:cts:chant:antiphonary.einsiedeln121.cantus.text
 
-     URN:CTS:CHANT:ANTIPHONARY.EINSIEDELN121.CANTUS.NEUME
+     urn:cts:chant:antiphonary.einsiedeln121.cantus.neume
 
 # Encoding Rules #
 - "unclear" = mark unclear passages
