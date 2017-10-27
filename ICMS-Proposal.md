@@ -59,3 +59,7 @@ Includes:
 - Episema
 - Liquescence
 - Significative/Romanian letters
+
+UNIQUE MATERIAL & UNIQUE RESULTS 
+First time designed a system 
+Oldest extant examples 
