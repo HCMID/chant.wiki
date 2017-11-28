@@ -1,6 +1,6 @@
 ### Encoding the Oldest Western Music {DH}
 
-> ALlyn Waller, Toni Armstrong, Julia Spiegel, Nicolas Guarracino, Hannah Nyugen, Marika Fox
+> Allyn Waller, Toni Armstrong, Julia Spiegel, Nicolas Guarracino, Hannah Nyugen, Marika Fox
 
 This project proposes a solution to encoding the oldest Western musical notation, neumes, along with the corresponding text in two aligned documents. 
  
@@ -42,7 +42,7 @@ Our talk will illustrate querying of digital editions of neumes, including embed
 The documentation of the Virgapes system and our work to date are freely available on github.  
 
 
-### Editing Manuscripts with Neumes Using the "Virgapes" Digital Neume Alphabet {Posters}
+### Editing Manuscripts with Neumes Using the "Virgapes" Digital Neume Alphabet {Posters on the Hill}
 
 In this project, we present a new system for digitally encoding Medieval manuscripts with chant marked with neumatic musical notation.  We show how we can use these editions to search for patterns such as the longest group of neumes which repeat, or the longest melisma, or to explore correlations between neume patterns and the vowels of the corresponding text.  
 
