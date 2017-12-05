@@ -44,6 +44,15 @@
 
 ---
 
+### How We Do It
+
+- Virgapes alphabet system
+- Parallel latin text and neume documents
+
+![neume_styles](https://github.com/HCMID/chant/blob/master/notes/illustrations/neumeChart.jpg)
+
+---
+
 ### Why Does this Matter?
 
 - No one else is doing it
