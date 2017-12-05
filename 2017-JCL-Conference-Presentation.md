@@ -24,7 +24,7 @@
 
 ---
 
-![einsiedeln121](https://raw.githubusercontent.com/HCMID/chant/notes/illustrations/puerNatusEst.jpg)
+![einsiedeln121](https://github.com/HCMID/chant/blob/master/notes/illustrations/puerNatusEst.jpg)
 
 ---
 
