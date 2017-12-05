@@ -4,17 +4,19 @@
 
 ### Who We Are: Allyn & Toni
 
+- Part of Chants team at College of the Holy Cross' Manuscripts, Inscriptions, and Documents Club
+
 ---
 
 ### Allyn Waller, College of the Holy Cross
 
-[[image of Allyn doing high school latin]]
+[image of Allyn doing high school latin]
 
 ---
 
 ### Toni Armstrong, Clark University
 
-[[image of Toni's Roman Soldier]]
+[image of Toni's Roman Soldier]
 
 ---
 
@@ -22,7 +24,7 @@
 
 ---
 
-[[glorious image of the manuscript]]
+[!image(puerNatusEst.jpg)]
 
 ---
 
