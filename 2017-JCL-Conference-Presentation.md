@@ -24,7 +24,7 @@
 
 ---
 
-[!image(puerNatusEst.jpg)]
+![einsiedeln121](puerNatusEst.jpg)
 
 ---
 
