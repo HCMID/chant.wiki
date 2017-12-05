@@ -30,7 +30,8 @@
 
 ### How We Got Here: High School Latin
 
-[[image of our hs latin teachers??]]
+![allyn](https://github.com/HCMID/chant/blob/master/Toga.jpg)
+![toni](https://github.com/HCMID/chant/blob/master/notes/illustrations/10451117_914316128597458_7198271432615235676_n.jpg)
 
 --- 
 
