@@ -30,8 +30,7 @@
 
 ### How We Got Here: High School Latin
 
-![allyn](https://github.com/HCMID/chant/blob/master/Toga.jpg)
-![toni](https://github.com/HCMID/chant/blob/master/notes/illustrations/10451117_914316128597458_7198271432615235676_n.jpg)
+<img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/Toga.jpg" height="650" width="450"><img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/10451117_914316128597458_7198271432615235676_n.jpg" height="650" width="450">
 
 --- 
 
