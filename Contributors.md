@@ -6,7 +6,7 @@ Nick Guarracino, College of the Holy Cross
 
 Julia Spiegel, College of the Holy Cross
 
-Micheal Shun, College of the Holy Cross
+Michael Shun, College of the Holy Cross
 
 Rosamund Mitchell, College of the Holy Cross
 
