@@ -10,7 +10,7 @@
 - Allyn Waller (College of the Holy Cross)
 - Toni Armstrong (Clark University)
 
-![chants](https://github.com/HCMID/chant/blob/master/chants-9-29.jpg)
+![chants](https://github.com/HCMID/chant/blob/master/chant-9-29.jpeg)
 
 ---
 
