@@ -11,6 +11,7 @@
 - Toni Armstrong (Clark University)
 
 ![chants](https://github.com/HCMID/chant/blob/master/notes/illustrations/Chants929.jpeg)
+_Photo by Hui Li_
 
 ---
 
