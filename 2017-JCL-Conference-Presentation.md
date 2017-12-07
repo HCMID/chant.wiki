@@ -10,6 +10,8 @@
 - Allyn Waller (College of the Holy Cross)
 - Toni Armstrong (Clark University)
 
+![chants](https://github.com/HCMID/chant/blob/master/notes/illustrations/chant-9-29.jpg)
+
 ---
 
 ### What We Study: Einsiedeln 121
