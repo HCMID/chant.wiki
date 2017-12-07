@@ -24,7 +24,7 @@
 
 ### How We Got Here: High School Latin
 
-<img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/Toga.jpg" height="550" width="350"><img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/ToniToga.jpg" height="550" width="350">
+<img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/Toga.jpg" height="550" width="350"><img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/tonitoga.jpg" height="550" width="350">
 
 --- 
 
