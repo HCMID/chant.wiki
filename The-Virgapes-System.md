@@ -79,19 +79,19 @@ notes whether a neume has liquescence or not
   `       <title>Insert Title of Feast</title>`<br>
    `    </titleStmt>`<br>
     `   <editionStmt>`<br>
-         <p>Original diplomatic edition of MS XYZ</p>
-       </editionStmt>
-       <publicationStmt>
-         <p>Digitally published by HC MID</p>
-       </publicationStmt>
-       <sourceDesc>
-         <p>Directly edited from images</p>
-       </sourceDesc>
-     </fileDesc>
-   </teiHeader>
-   <text>
-     <body>
-       <div n="AMS Number">
+ `        <p>Original diplomatic edition of MS XYZ</p>`<br>
+      `</editionStmt>`<br>
+`       <publicationStmt>`<br>
+ `        <p>Digitally published by HC MID</p>`<br>
+  `     </publicationStmt>`<br>
+   `    <sourceDesc>`<br>
+    `     <p>Directly edited from images</p>`<br>
+     `  </sourceDesc>`<br>
+`     </fileDesc>`<br>
+ `  </teiHeader>`<br>
+  ` <text>`<br>
+   `  <body>`<br>
+    `   <div n="AMS Number">`<br>
 
 
  # AMS Number #
