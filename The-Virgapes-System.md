@@ -1,4 +1,4 @@
-The virgapes system assigns a unique identifier to every type of neume listed in Cardine's guide to neumes. With a four-part identifier, we can distinguish the number of pitches in the neume, the relative motion of the pitches, the presence and location of an episema, and the presence of a liquescent form. Each part is signified with a number and each part is separated by a period. 
+The virgapes system assigns a unique identifier to every type of neume listed in [Cardine?]. With a four-part identifier, we can distinguish the number of pitches in the neume, the relative motion of the pitches, the presence and location of an episema, and the presence of a liquescent form. Each part is signified with a number and each part is separated by a period. 
 
 For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pitch, is the first (of two) one-pitch neumes, and has no episema or liquescence. A liquescent virga would be encoded as 1.1.0.1. A virga with an episema would be encoded as 1.1.1.0. 
 
@@ -71,14 +71,14 @@ notes whether a neume has liquescence or not
 - Updated as needed 
 
 # Header Text #
- `<xml version="1.0" encoding="UTF-8">'
- '<TEI xmlns="http://www.tei-c.org/ns/1.0">'
-   <teiHeader>
-     <fileDesc>
-       <titleStmt>
-         <title>Insert Title of Feast</title>
-       </titleStmt>
-       <editionStmt>
+ `<xml version="1.0" encoding="UTF-8">`
+` <TEI xmlns="http://www.tei-c.org/ns/1.0">`
+`   <teiHeader>`
+`     <fileDesc>`
+ `      <titleStmt> `
+  `       <title>Insert Title of Feast</title>`
+   `    </titleStmt>`
+    `   <editionStmt>`
          <p>Original diplomatic edition of MS XYZ</p>
        </editionStmt>
        <publicationStmt>
@@ -91,7 +91,7 @@ notes whether a neume has liquescence or not
    </teiHeader>
    <text>
      <body>
-       <div n="AMS Number">`
+       <div n="AMS Number">
 
 
  # AMS Number #
