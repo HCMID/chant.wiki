@@ -1,4 +1,4 @@
-The virgapes system assigns a unique identifier to every type of neume listed in [Cardine?]. With a four-part identifier, we can distinguish the number of pitches in the neume, the relative motion of the pitches, the presence and location of an episema, and the presence of a liquescent form. Each part is signified with a number and each part is separated by a period. 
+The virgapes system assigns a unique identifier to every type of neume listed in [Cardine's Guide to Neumes]. With a four-part identifier, we can distinguish the number of pitches in the neume, the relative motion of the pitches, the presence and location of an episema, and the presence of a liquescent form. Each part is signified with a number and each part is separated by a period. 
 
 For example, a virga would be encoded as 1.1.0.0, to indicate that it has one pitch, is the first (of two) one-pitch neumes, and has no episema or liquescence. A liquescent virga would be encoded as 1.1.0.1. A virga with an episema would be encoded as 1.1.1.0. 
 
@@ -73,25 +73,25 @@ notes whether a neume has liquescence or not
 # Header Text #
  `<xml version="1.0" encoding="UTF-8">`<br>
 ` <TEI xmlns="http://www.tei-c.org/ns/1.0">`<br>
-`   <teiHeader>`<br>
-`     <fileDesc>`<br>
- `      <titleStmt> `<br>
-  `       <title>Insert Title of Feast</title>`<br>
-   `    </titleStmt>`<br>
-    `   <editionStmt>`<br>
- `        <p>Original diplomatic edition of MS XYZ</p>`<br>
-      `</editionStmt>`<br>
-`       <publicationStmt>`<br>
- `        <p>Digitally published by HC MID</p>`<br>
-  `     </publicationStmt>`<br>
-   `    <sourceDesc>`<br>
-    `     <p>Directly edited from images</p>`<br>
-     `  </sourceDesc>`<br>
-`     </fileDesc>`<br>
- `  </teiHeader>`<br>
-  ` <text>`<br>
-   `  <body>`<br>
-    `   <div n="AMS Number">`<br>
+&nbsp;&nbsp;`<teiHeader>`<br>
+&nbsp;&nbsp;&nbsp;`<fileDesc>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp; `<titleStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<title>Insert Title of Feast</title>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</titleStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<editionStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<p>Original diplomatic edition of MS XYZ</p>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</editionStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<publicationStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<p>Digitally published by HC MID</p>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</publicationStmt>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<sourceDesc>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<p>Directly edited from images</p>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</sourceDesc>`<br>
+&nbsp;&nbsp;&nbsp;`</fileDesc>`<br>
+&nbsp;&nbsp;`</teiHeader>`<br>
+&nbsp;`<text>`<br>
+&nbsp;&nbsp;`<body>`<br>
+&nbsp;&nbsp;&nbsp;`<div n="AMS Number">`<br>
 
 
  # AMS Number #
