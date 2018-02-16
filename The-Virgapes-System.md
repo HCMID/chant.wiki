@@ -71,24 +71,29 @@ notes whether a neume has liquescence or not
 - Updated as needed 
 
 # Header Text #
-<?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <teiHeader>
-    <fileDesc>
-      <titleStmt>
-        <title>First advent</title>
-      </titleStmt>
-      <editionStmt>
-        <p>Original diplomatic edition of MS XYZ</p>
-      </editionStmt>
-      <publicationStmt>
-        <p>Digitally published by HC MID</p>
-      </publicationStmt>
-      <sourceDesc>
-        <p>Directly edited from images</p>
-      </sourceDesc>
-    </fileDesc>
-  </teiHeader>
-  <text>
-    <body>
-      <div n="11">
+> <?xml version="1.0" encoding="UTF-8"?>
+> <TEI xmlns="http://www.tei-c.org/ns/1.0">
+>   <teiHeader>
+>     <fileDesc>
+>       <titleStmt>
+>         <title>Insert Title of Feast</title>
+>       </titleStmt>
+>       <editionStmt>
+>         <p>Original diplomatic edition of MS XYZ</p>
+>       </editionStmt>
+>       <publicationStmt>
+>         <p>Digitally published by HC MID</p>
+>       </publicationStmt>
+>       <sourceDesc>
+>         <p>Directly edited from images</p>
+>       </sourceDesc>
+>     </fileDesc>
+>   </teiHeader>
+>   <text>
+>     <body>
+>       <div n="AMS Number">
+
+
+ # AMS Number #
+
+ # Language #
