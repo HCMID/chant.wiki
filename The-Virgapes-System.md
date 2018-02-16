@@ -71,14 +71,14 @@ notes whether a neume has liquescence or not
 - Updated as needed 
 
 # Header Text #
- `<xml version="1.0" encoding="UTF-8">`
-` <TEI xmlns="http://www.tei-c.org/ns/1.0">`
-`   <teiHeader>`
-`     <fileDesc>`
- `      <titleStmt> `
-  `       <title>Insert Title of Feast</title>`
-   `    </titleStmt>`
-    `   <editionStmt>`
+ `<xml version="1.0" encoding="UTF-8">`<br>
+` <TEI xmlns="http://www.tei-c.org/ns/1.0">`<br>
+`   <teiHeader>`<br>
+`     <fileDesc>`<br>
+ `      <titleStmt> `<br>
+  `       <title>Insert Title of Feast</title>`<br>
+   `    </titleStmt>`<br>
+    `   <editionStmt>`<br>
          <p>Original diplomatic edition of MS XYZ</p>
        </editionStmt>
        <publicationStmt>
