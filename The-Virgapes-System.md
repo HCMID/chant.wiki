@@ -69,3 +69,31 @@ notes whether a neume has liquescence or not
 - Set of letters: A B C D E F G H I L M N O P Q R S T U X
 - Uses "u" not "v"; "i" not "j"
 - Updated as needed 
+
+# Header Text #
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Insert Title of Feast</title>
+      </titleStmt>
+      <editionStmt>
+        <p>Original diplomatic edition of MS XYZ</p>
+      </editionStmt>
+      <publicationStmt>
+        <p>Digitally published by HC MID</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Directly edited from images</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div n="AMS Number">
+
+
+ # AMS Number #
+
+ # Language #
