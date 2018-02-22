@@ -25,8 +25,6 @@ _Photo by Hui Li_
 
 ### How We Got Here: High School Latin
 
-<img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/Toga.jpg" height="500" width="300"><img src="https://github.com/HCMID/chant/blob/master/notes/illustrations/tonitoga.jpg" height="500" width="350">
-
 --- 
 
 ### What We Do with Einsiedeln 121: Edit it...
