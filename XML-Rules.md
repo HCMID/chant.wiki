@@ -1,5 +1,7 @@
 # Rules of Encoding
 
+## Structural Codes
+
 ### Introductory text
 
 `<?xml version="1.0" encoding="UTF-8"?>`<br>
@@ -20,6 +22,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</sourceDesc>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`</fileDesc>`<br>
 &nbsp;`</teiHeader>`
+
+## Recording Variances
 
 ### Variant/Ambiguous Vowels
 
