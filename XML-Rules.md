@@ -2,7 +2,7 @@
 
 ## Structural Codes
 
-### Introductory text
+### Meta Text
 
 `<?xml version="1.0" encoding="UTF-8"?>`<br>
 `<TEI xmlns="http://www.tei-c.org/ns/1.0">`<br>
@@ -22,6 +22,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</sourceDesc>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`</fileDesc>`<br>
 &nbsp;`</teiHeader>`
+
+### Divisons
+
+Divided by Feast Day using the Antiphonale Missarum Sextuplex (AMS) number. See: [AMS](https://www.dropbox.com/s/3dps0t2v3jukvom/Antiphonale%20Missarum%20Sextuplex.pdf?dl=0).  <br>
+<br>
+Coded as:<br>
+`<div n="#"></div>`<br>
+**#** should be replaced by the AMS number.
 
 ## Recording Variances
 
