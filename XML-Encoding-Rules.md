@@ -33,7 +33,9 @@ Coded as:<br>
 
 ### Text
 
-Record typical text and neumes as `<ab></ab>`.  
+Record typical text and neumes as `<ab></ab>`.<br>
+<br>
+Start a new block after each string of text.  Check against [Cantus](http://cantus.uwaterloo.ca/search) for text block.
 
 ### Rubric
 
