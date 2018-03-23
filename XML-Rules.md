@@ -40,21 +40,9 @@ Record typical text and neumes as `<ab></ab>`.
 Often, the chant genre will be noted in abbreviation to the left of the text in a different color.  This is marked as Rubric.  This would appear as V, GR, CM, etc.<br>
 <br>
 Code as:<br>
-`<ab type="rubric"><choice><abbr>Of</abbr>`<br>
-`<expan>Offertory</expan></choice></ab>`<br>
+`<ab type="rubric">Of</ab>`<br>
 <br>
-`<ab type="rubric"></ab>`<br>
-This characterizes the anonymous block tag for the rubric.<br>
-<br>
-`<choice></choice>`<br>
-This tag is used in and out of the Rubric characterization.  It marks an editorial choice, in this case to expand an abbreviation.<br>
-<br>
-`<abbr></abbr>` <br>
-Marks an abbreviation. Can be used also outside of rubric, used with the choice tags.<br>
-<br>
-`<expan></expan>`<br>
-Is used to mark an editorial addition. Also used outside rubric, with choice tags.  In this case, it marks our suggested expansion of an abbreviation.  
-
+_See also: Abbreviations (below) as most Rubric are noted as an abbreviation._
 ## Recording Variances
 
 ### WIP
@@ -78,6 +66,23 @@ This marks a noted error in the text, and wraps the incorrect text.<br>
 <br>
 `<corr></corr>`<br>
 This marks a correction, and is an editorial suggestion.
+
+### Abbreviation
+
+When text is abbreviated, as in rubric, mark it as follows:<br>
+`<choice><abbr>Of</abbr><expan>Offertory</expan></choice>`<br>
+<br>
+`<ab type="rubric"></ab>`<br>
+This characterizes the anonymous block tag for the rubric.<br>
+<br>
+`<choice></choice>`<br>
+This tag is used in and out of the Rubric characterization.  It marks an editorial choice, in this case to expand an abbreviation.<br>
+<br>
+`<abbr></abbr>` <br>
+Marks an abbreviation. Can be used also outside of rubric, used with the choice tags.<br>
+<br>
+`<expan></expan>`<br>
+Is used to mark an editorial addition. Also used outside rubric, with choice tags.  In this case, it marks our suggested expansion of an abbreviation.  
 
 ### Variant/Ambiguous Vowels
 
