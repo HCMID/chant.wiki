@@ -18,7 +18,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<sourceDesc>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<p>Directly edited from images</p>`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</sourceDesc>`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;`</fileDesc>`
+&nbsp;&nbsp;&nbsp;&nbsp;`</fileDesc>`<br>
 &nbsp;`</teiHeader>`
 
 ### Variant/Ambiguous Vowels
