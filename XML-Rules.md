@@ -65,6 +65,20 @@ If there is an element to revisit, mark it with `<wip></wip>` tags.  This should
 
 If an element is unclear, mark it with `<unclear></unclear>` and record as best as possible.  If there is a question on material, whether neume or text, it must be delineated. 
 
+### Correction
+
+If an element is wrong in the text, mark it as follows:<br>
+`<choice><sic>iustitia</sic><corr>iustitiam</corr></choice>`<br>
+<br>
+`<choice></choice>`<br>
+This governs the sic/corr tags, and marks an editorial choice.<br>
+<br>
+`<sic></sic>`<br>
+This marks a noted error in the text, and wraps the incorrect text.<br>
+<br>
+`<corr></corr>`<br>
+This marks a correction, and is an editorial suggestion.
+
 ### Variant/Ambiguous Vowels
 
 Use the code:<br>
