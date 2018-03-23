@@ -57,6 +57,14 @@ Is used to mark an editorial addition. Also used outside rubric, with choice tag
 
 ## Recording Variances
 
+### WIP
+
+If there is an element to revisit, mark it with `<wip></wip>` tags.  This should be material to _revisit_ not something that will remain unclear.
+
+### Unclear 
+
+If an element is unclear, mark it with `<unclear></unclear>` and record as best as possible.  If there is a question on material, whether neume or text, it must be delineated. 
+
 ### Variant/Ambiguous Vowels
 
 Use the code:<br>
