@@ -23,13 +23,37 @@
 &nbsp;&nbsp;&nbsp;&nbsp;`</fileDesc>`<br>
 &nbsp;`</teiHeader>`
 
-### Divisons
+### Section Divisons (Feast Day)
 
 Divided by Feast Day using the Antiphonale Missarum Sextuplex (AMS) number. See: [AMS](https://www.dropbox.com/s/3dps0t2v3jukvom/Antiphonale%20Missarum%20Sextuplex.pdf?dl=0).  <br>
 <br>
 Coded as:<br>
 `<div n="#"></div>`<br>
 **#** should be replaced by the AMS number.
+
+### Text
+
+Record typical text and neumes as `<ab></ab>`.  
+
+### Rubric
+
+Often, the chant genre will be noted in abbreviation to the left of the text in a different color.  This is marked as Rubric.  This would appear as V, GR, CM, etc.<br>
+<br>
+Code as:
+`<ab type="rubric"><choice><abbr>Of</abbr>`<br>
+`<expan>Offertory</expan></choice></ab>`<br>
+<br>
+`<ab type="rubric"></ab>`<br>
+This characterizes the anonymous block tag for the rubric.<br>
+<br>
+`<choice></choice>`<br>
+This tag is used in and out of the Rubric characterization.  It marks an editorial choice, in this case to expand an abbreviation.<br>
+<br>
+`<abbr></abbr>` <br>
+Marks an abbreviation. Can be used also outside of rubric, used with the choice tags.
+<br>
+`<expan></expan>`<br>
+Is used to mark an editorial addition. Also used outside rubric, with choice tags.  In this case, it marks our suggested expansion of an abbreviation.  
 
 ## Recording Variances
 
