@@ -72,9 +72,6 @@ This marks a correction, and is an editorial suggestion.
 When text is abbreviated, as in rubric, mark it as follows:<br>
 `<choice><abbr>Of</abbr><expan>Offertory</expan></choice>`<br>
 <br>
-`<ab type="rubric"></ab>`<br>
-This characterizes the anonymous block tag for the rubric.<br>
-<br>
 `<choice></choice>`<br>
 This tag is used in and out of the Rubric characterization.  It marks an editorial choice, in this case to expand an abbreviation.<br>
 <br>
