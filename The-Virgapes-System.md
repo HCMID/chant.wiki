@@ -33,7 +33,10 @@ notes whether a neume has episema, and if so, on which pitch
 notes whether a neume has liquescence or not
 
 - '0' = no liquescence
-- '1' = liquescence
+- '1' = liquescence marked on first pitch
+- '2' = liquescence marked on second pitch
+- etc.
+
 
 # Standards for entering neumes #
 
