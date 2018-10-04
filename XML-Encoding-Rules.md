@@ -47,9 +47,6 @@ Code as:<br>
 _See also: Abbreviations (below) as most Rubric are noted as an abbreviation._
 ## Recording Variances
 
-### WIP
-
-If there is an element to revisit, mark it with `<wip></wip>` tags.  This should be material to _revisit_ not something that will remain unclear.
 
 ### Unclear 
 
