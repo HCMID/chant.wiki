@@ -50,6 +50,10 @@ Hesbert's records appear like:
 
 ## Validate & Verify
 
+Validating = computer checking
+
+Verifying = human checking
+
 ### Running the commands
 
 Open the terminal.  On windows, this is Git Bash. On Macs, it is the Terminal.
@@ -59,3 +63,15 @@ Enter `sbt console` to launch the scala console in the terminal.
 Enter `:load scripts/validate.sc` to load the validation script.
 
 Enter `validate("PageURN")` replacing PageURN with the appropriate page urn (found in the last column of the dse).
+
+To quit the scala terminal, use the command `:q`.  To quit the terminal, use `exit`.
+
+### Checking the results
+
+Once generated, validations live in chant/validation.  
+
+Check `summary.md` first.  Are there errors in the dse?
+
+Next, check `dse-validation.md`.  Are the records consistent? Are there any errors?
+
+Finally, check `dse-verification.md`.  You may want to turn on markdown preview in Atom - Packages > Markdown Preview > Toggle Preview. 
