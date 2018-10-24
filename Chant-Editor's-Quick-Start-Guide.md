@@ -74,4 +74,4 @@ Check `summary.md` first.  Are there errors in the dse?
 
 Next, check `dse-validation.md`.  Are the records consistent? Are there any errors?
 
-Finally, check `dse-verification.md`.  You may want to turn on markdown preview in Atom - Packages > Markdown Preview > Toggle Preview. 
+Finally, check `dse-verification.md`.  You may want to turn on markdown preview in Atom - Packages > Markdown Preview > Toggle Preview. Follow the link `all dse relations of page...`. Are all areas of the page covered?  Are all the boxes fully formed?
