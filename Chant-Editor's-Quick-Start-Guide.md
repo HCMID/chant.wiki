@@ -21,9 +21,9 @@ You will need:
      `</div>`<br>
 `</div>`
 
-The feast & chant ID numbers come from Hesbert.  We precede these numbers with an 'h' for Hesbert.  
+The feast & chant ID numbers come from Hesbert.  We precede these numbers with an `h` for Hesbert.  
 
-The number for the `<ab>` begins with 1 for each new chant.  When describing a rubric, use 'rubric'.  
+The number for the `<ab>` begins with `1` for each new chant.  When describing a rubric, use `rubric`.  
 
 ### Using Hesbert
 
@@ -44,6 +44,7 @@ Hesbert's records appear like:
 * Rubric is always noted with the chant it refers to, and the `<ab>` it belongs to is named `rubric`.
 * When an Alleluia has 'Alleluia' and a verse without rubric to define the verse as a new chant, they belong to the same chant.
 * The title of a feast day is often encoded with `h00` as the chant ID, according to Hesbert.
+* When a chant or feast does not occur in Hesbert, it is given an arbitrary number distinguished with a preceding `x`.
 
 ## DSE
 
