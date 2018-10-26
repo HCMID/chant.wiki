@@ -48,6 +48,46 @@ Hesbert's records appear like:
 
 ## DSE
 
+'DSE' stands for Digital Scholarly Edition. It serves as a scheme for our edition, since we complete it in order of the manuscript.  The DSE indexes three units: the text, the reference image, and the context.  
+
+### The Text Citation
+
+The text citation uses a CTS URN to describe the text.  CTS = Canonical Text Sequence, and URN = universally recognized name.  It is a way to persistently refer to the same section of text, whether it moves texts, appears separate from the rest of a text, or appears "in order."
+
+Generate the text citation for chant with this template:
+
+`urn:cts:chant:massordinary.MANUSCRIPT.VERSION:FEAST ID.CHANT ID.SUBSECTION`
+
+The first part, `urn:cts:chant:massordinary` will be consistent in the chant manuscripts we have begun so far, since they are all books of chant for the Mass Ordinary.  
+
+* Manuscript: for our purposes, the 'exemplar' section of the URN is the manuscript.  This could be eins121, sg359, or sg339 for the manuscripts we have already begun.
+* Version: either text or neumes
+* Feast ID: comes from Hesbert ([toarmstrong/chant-tutorial18/hesbert/](https://github.com/toarmstrong/chants-tutorial18/blob/master/hesbert/hesbert-sequence.tsv)) and describes each new feast, is preceded with `h`
+* Chant ID: comes from Hesbert ([toarmstrong/chant-tutorial18/hesbert/](https://github.com/toarmstrong/chants-tutorial18/blob/master/hesbert/hesbert-sequence.tsv)) and describes each chant within the feast day, is preceded with `h`
+* Subsection: begins with `1` for each section within a chant, or it could be `rubric` for the rubric beginning each chant
+
+An example of a complete text citation: `urn:cts:chant:massordinary.sg359.text:h008.h00.1`
+
+### Image Region of Interest
+
+Generate the URN for the image region of interest (each cited section) using Cite2 (linked here: [chant/surfaces](https://github.com/HCMID/chant/tree/master/views)).  
+
+Make sure to include the entire text and all associated neumes.  Avoid anything that is not directly relevant to the cited text (You don't need to include the rubric when citing the chant.  You don't need to include the chant when citing the rubric.)  
+
+Whatever text is included in the text citation (you can check with the edition to confirm!) should appear in the image citation.
+
+### Surface 
+
+The surface URN (like the text URN) has a standard format with specific variables.  
+
+`urn:cite2:SOURCE:MANUSCRIPTpages.v1:PAGE NUMBER`
+
+* Source: The images we have used so far come from e-codices, so we cite them with `ecod`
+* Manuscript: The same code as appears in the Text URN: eins121, sg359, sg339 ("pages" appears here, it could also be images, but since we are citing pages, it stays!)
+* Page Number: As according to e-codices' numbering system
+
+A complete example: `urn:cite2:ecod:sg359pages.v1:36`
+
 ## Validate & Verify
 
 Validating = computer checking
