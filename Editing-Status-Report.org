@@ -1,0 +1,13 @@
+updated 12.7.18
+
+***
+
+|   |Einsiedeln121||StGallen359||
+|   |text|neumes|text|neumes
+|---|---|---|---|---|
+| h007_2  | X  |   | X |   |
+| h008 | X |   | X |   |
+| h009  | X | X | X | started |
+| h010  | X | X | X | X |
+| h011  | X | X | X |   |
+| h012  | X |   | X |   |
