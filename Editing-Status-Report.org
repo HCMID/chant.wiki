@@ -15,5 +15,5 @@ updated 1.25.19
 
 ***
 
-* validators on TA and MF machines have error messages
-* need a duplicate neume map!
+validators on TA and MF machines have error messages
+need a duplicate neume map!
