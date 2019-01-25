@@ -8,6 +8,6 @@ updated 12.7.18
 | h007_2  | X  |   | X |   |
 | h008 | X |   | X |   |
 | h009  | X | X | X | X |
-| h010  | X | X | X | X |
+| h010  | X | X | X | started |
 | h011  | X | X | X |   |
 | h012  | X |   | X |   |
