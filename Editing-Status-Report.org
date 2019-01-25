@@ -13,5 +13,7 @@ updated 1.25.19
 | h011  | X | X | X |   |
 | h012  | X |   | X |   |
 
+***
+
 * validators on TA and MF machines have error messages
 * need a duplicate neume map!
