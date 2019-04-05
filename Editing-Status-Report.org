@@ -5,12 +5,12 @@ updated 4.5.19
 |   |Einsiedeln121||StGallen359||
 |   |text|neumes|text|neumes
 |---|---|---|---|---|
-| h007 | started (finished thru h04) |  |  |  |
+| h007 | X |  |  |  |
 | h007_2  | X  |   | X |   |
-| h008 | X | started 1.25 | X |   |
-| h009  | X | X | X | X |
-| h010  | X | X | X | started 1.25 |
-| h011  | X | X | X |   |
+| h008 | X |  | X | completed thru h04 (started)  |
+| h009  | X | h01/h02 (h04 started) | X | X |
+| h010  | X | h01 done | X | started 1.25 |
+| h011  | X |  | X |   |
 | h012  | X |   | X |   |
 
 ***
