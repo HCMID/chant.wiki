@@ -1,11 +1,11 @@
-updated 1.25.19
+updated 4.5.19
 
 ***
 
 |   |Einsiedeln121||StGallen359||
 |   |text|neumes|text|neumes
 |---|---|---|---|---|
-| h007 | started 1.25 (finished thru h02) |  |  |  |
+| h007 | started (finished thru h04) |  |  |  |
 | h007_2  | X  |   | X |   |
 | h008 | X | started 1.25 | X |   |
 | h009  | X | X | X | X |
@@ -14,6 +14,3 @@ updated 1.25.19
 | h012  | X |   | X |   |
 
 ***
-
-validators on TA and MF machines have error messages
-need a duplicate neume map!
