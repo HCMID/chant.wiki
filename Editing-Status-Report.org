@@ -7,7 +7,7 @@ updated 4.5.19
 |---|---|---|---|---|
 | h007 | X |  |  |  |
 | h007_2  | X  |   | X |   |
-| h008 | X |  | X | completed thru h04 (started)  |
+| h008 | X |  | X | completed thru h05 start with h008.x01  |
 | h009  | X | h01/h02 (h04 started) | X | X |
 | h010  | X | h01 done | X | started 1.25 |
 | h011  | X |  | X |   |
