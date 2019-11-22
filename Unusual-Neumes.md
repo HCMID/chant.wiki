@@ -14,3 +14,4 @@
 |Two significative "t"s | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.7852,0.4265,0.08834,0.04507&wID=250&CVT=JPEG) |
 | Quilisma with one punctum and one apostrophe | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.8996,0.4335,0.03155,0.02083&wID=250&CVT=JPEG) |
 | Interrupted virga | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.6698,0.5138,0.05048,0.02925&wID=250&CVT=JPEG) |
+| Porrectus with two dots |![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.7828,0.6184,0.02494,0.01903&wID=250&CVT=JPEG) |
