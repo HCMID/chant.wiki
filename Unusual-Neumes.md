@@ -1,0 +1,15 @@
+| Label | Image |
+| :--- | :--- |
+|  A ornamented pes or lazy torculus |   ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.1935,0.1318,0.06701,0.03065&wID=250&CVT=JPEG) |
+| Porrectus with two punctums | ![]( http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.3410,0.1206,0.06280,0.03866&wID=250&CVT=JPEG) |
+| Uncertain torculus |![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.1818,0.1665,0.03966,0.03325&wID=250&CVT=JPEG) |
+| An uncertain episemic porrectus flexus | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.3194,0.2007,0.1016,0.03345&wID=250&CVT=JPEG) |
+| Porrectus with a dot | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.1316,0.6540,0.06761,0.03926&wID=250&CVT=JPEG) |
+| An episemic porrectus flexus | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.2416,0.6601,0.05799,0.03185&wID=250&CVT=JPEG) |
+|A bivirga with two punctums| ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_48_41_0.tif&RGN=0.2470,0.6947,0.02704,0.01563&wID=250&CVT=JPEG) |
+| A virga with three punctums | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.6911,0.1312,0.05409,0.03726&wID=250&CVT=JPEG) |
+| A quilisma with two punctums| ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.4694,0.1643,0.08774,0.04527&wID=250&CVT=JPEG) |
+| Climacus with three punctums with the first barred |![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.6391,0.2075,0.04778,0.03506&wID=250&CVT=JPEG)|
+|Tristrophe with episema | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.6959,0.4381,0.04357,0.03365&wID=250&CVT=JPEG) |
+|Two significative "t"s | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.7852,0.4265,0.08834,0.04507&wID=250&CVT=JPEG) |
+| Quilisma with one punctum and one apostrophe | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.8996,0.4335,0.03155,0.02083&wID=250&CVT=JPEG) |
