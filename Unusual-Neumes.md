@@ -16,3 +16,4 @@
 | Interrupted virga | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.6698,0.5138,0.05048,0.02925&wID=250&CVT=JPEG) |
 | Porrectus with two dots |![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_49_42_0.tif&RGN=0.7828,0.6184,0.02494,0.01903&wID=250&CVT=JPEG) |
 | Bivirga with four punctums |![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_50_43_0.tif&RGN=0.3903,0.1236,0.04507,0.03325&wID=250&CVT=JPEG) |
+| Bivirga with the 2nd ornamented | ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/ecod/codsang359imgs/v1/csg359_0_50_43_0.tif&RGN=0.3489,0.2746,0.02945,0.01843&wID=250&CVT=JPEG)|
