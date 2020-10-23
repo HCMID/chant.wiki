@@ -1,5 +1,5 @@
-![Column 1](https://photos.app.goo.gl/Lp61hmjotLmZjeM26)
+![Column 1](https://github.com/HCMID/chant/blob/master/IMG_8147.jpg?raw=true)
 
-![Column 2](https://drive.google.com/file/d/17tqLp-V655anXjyULibyNUsChjzAwoRC/view)
+![Column 2](https://github.com/HCMID/chant/blob/master/IMG_8148.jpg?raw=true)
 
-![Column 3](https://drive.google.com/file/d/1LhiG11pJipmyUTIKP8GzSbAQCu3m3oaA/view)
+![Column 3](https://github.com/HCMID/chant/blob/master/IMG_8149.jpg?raw=true)
